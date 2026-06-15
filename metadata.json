@@ -1,0 +1,6 @@
+{
+  "name": "3D Sci Calculator",
+  "description": "Futuristic Glassmorphic 3D Geometric and Scientific Calculator featuring interactive real-time 3D shape math, advanced scientific operations, unit conversions, local calculation history, and PDF exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

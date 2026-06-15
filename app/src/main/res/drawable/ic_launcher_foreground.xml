@@ -1,0 +1,70 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Blueprint Tech Ring -->
+    <path
+        android:strokeColor="#00D2FF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.4"
+        android:pathData="M 54 12 A 42 42 0 1 1 53.9 12" />
+
+    <path
+        android:strokeColor="#9B00E8"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.3"
+        android:pathData="M 54 17 A 37 37 0 1 0 54.1 17" />
+
+    <!-- Top Block Face -->
+    <path
+        android:fillColor="#00D2FF"
+        android:fillAlpha="0.8"
+        android:pathData="M 54 26 L 81 39.5 L 54 53 L 27 39.5 Z" />
+
+    <!-- Left Block Face -->
+    <path
+        android:fillColor="#9B00E8"
+        android:fillAlpha="0.75"
+        android:pathData="M 54 53 L 27 39.5 L 27 68.5 L 54 82 Z" />
+
+    <!-- Right Block Face -->
+    <path
+        android:fillColor="#D300C5"
+        android:fillAlpha="0.85"
+        android:pathData="M 54 53 L 81 39.5 L 81 68.5 L 54 82 Z" />
+
+    <!-- Inner Highlight Wires -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M 54 26 L 54 53" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M 27 39.5 L 54 53 L 81 39.5" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M 54 82 L 54 53" />
+
+    <!-- Aesthetic Outer Nodes -->
+    <path
+        android:fillColor="#00D2FF"
+        android:pathData="M 54 23 A 3 3 0 1 1 53.9 23" />
+    <path
+        android:fillColor="#9B00E8"
+        android:pathData="M 24 39.5 A 3 3 0 1 1 23.9 39.5" />
+    <path
+        android:fillColor="#D300C5"
+        android:pathData="M 84 39.5 A 3 3 0 1 1 83.9 39.5" />
+    <path
+        android:fillColor="#00FFCC"
+        android:pathData="M 54 85 A 3 3 0 1 1 53.9 85" />
+</vector>
